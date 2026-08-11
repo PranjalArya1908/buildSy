@@ -330,6 +330,17 @@
     align-items: center;
     justify-content: center;
   }
+  .swatch-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+  }
+  .swatch-box:hover img {
+    transform: scale(1.1);
+  }
   .swatch-box:hover {
     transform: scale(1.08);
     box-shadow: 0 6px 16px rgba(0,0,0,0.14);
@@ -807,7 +818,7 @@
     <button class="filter-pill" data-cat-index="0">Tiles</button>
     <button class="filter-pill" data-cat-index="1">Sanitaryware</button>
     <button class="filter-pill" data-cat-index="2">Bathware</button>
-    <button class="filter-pill" data-cat-index="3">Pipes</button>
+    <button class="filter-pill" data-cat-index="3">Kitchen</button>
     <button class="filter-pill" data-cat-index="4">Panels</button>
   </div>
 
@@ -821,12 +832,12 @@
       <div class="carousel-card state-center" data-index="0" data-cat="Tiles">
         <h3 class="card-header-title font-serif">Tiles</h3>
         <div class="swatch-grid-2x3">
-          <div class="swatch-box" style="background:#EBE6DD;" title="Cream Ivory Tile"></div>
-          <div class="swatch-box" style="background:#D4E0EB;" title="Sky Ceramic Tile"></div>
-          <div class="swatch-box" style="background:#3E6B8C;" title="Ocean Blue Vitrified"></div>
-          <div class="swatch-box" style="background:#E2D5C3;" title="Warm Sand Tile"></div>
-          <div class="swatch-box" style="background:#1B2A3A;" title="Charcoal Slate Tile"></div>
-          <div class="swatch-box" style="background:#C4AA90;" title="Terracotta Tile"></div>
+          <div class="swatch-box" title="Cream Ivory Tile"><img src="public/tiles/tiles (10).jpeg" alt="Cream Ivory Tile" loading="lazy"></div>
+          <div class="swatch-box" title="Sky Ceramic Tile"><img src="public/tiles/tiles (11).jpeg" alt="Sky Ceramic Tile" loading="lazy"></div>
+          <div class="swatch-box" title="Ocean Blue Vitrified"><img src="public/tiles/tiles (12).jpeg" alt="Ocean Blue Vitrified" loading="lazy"></div>
+          <div class="swatch-box" title="Warm Sand Tile"><img src="public/tiles/tiles (13).jpeg" alt="Warm Sand Tile" loading="lazy"></div>
+          <div class="swatch-box" title="Charcoal Slate Tile"><img src="public/tiles/tiles (2).jpeg" alt="Charcoal Slate Tile" loading="lazy"></div>
+          <div class="swatch-box" title="Terracotta Tile"><img src="public/tiles/tiles (3).jpeg" alt="Terracotta Tile" loading="lazy"></div>
         </div>
         <a class="card-footer-link" href="inspirations.html#tiles" data-cat="Tiles">View all inspirations →</a>
       </div>
@@ -835,12 +846,12 @@
       <div class="carousel-card state-right" data-index="1" data-cat="Sanitaryware">
         <h3 class="card-header-title font-serif">Sanitaryware</h3>
         <div class="swatch-grid-2x3">
-          <div class="swatch-box" style="background:#FAF8F5;" title="Matte Ceramic WC"></div>
-          <div class="swatch-box" style="background:#E2E8F0;" title="Tabletop Sink"></div>
-          <div class="swatch-box" style="background:#CBD5E1;" title="Gloss Basin"></div>
-          <div class="swatch-box" style="background:#8C6A4A;" title="Warm Earth Urinal"></div>
-          <div class="swatch-box" style="background:#F1F5F9;" title="Wall-Mounted WC"></div>
-          <div class="swatch-box" style="background:#334155;" title="Dark Accent Sink"></div>
+          <div class="swatch-box" title="Matte Ceramic WC"><img src="public/sanitaryware/sanitary (2).jpeg" alt="Matte Ceramic WC" loading="lazy"></div>
+          <div class="swatch-box" title="Tabletop Sink"><img src="public/sanitaryware/sanitary (3).jpeg" alt="Tabletop Sink" loading="lazy"></div>
+          <div class="swatch-box" title="Gloss Basin"><img src="public/sanitaryware/sanitary ware (2).jpeg" alt="Gloss Basin" loading="lazy"></div>
+          <div class="swatch-box" title="Warm Earth Urinal"><img src="public/sanitaryware/sanitary ware (3).jpeg" alt="Warm Earth Urinal" loading="lazy"></div>
+          <div class="swatch-box" title="Wall-Mounted WC"><img src="public/sanitaryware/sanitary ware (4).jpeg" alt="Wall-Mounted WC" loading="lazy"></div>
+          <div class="swatch-box" title="Dark Accent Sink"><img src="public/sanitaryware/sanitary ware.jpeg" alt="Dark Accent Sink" loading="lazy"></div>
         </div>
         <a class="card-footer-link" href="inspirations.html#sanitaryware" data-cat="Sanitaryware">View all inspirations →</a>
       </div>
@@ -849,26 +860,26 @@
       <div class="carousel-card state-far-right" data-index="2" data-cat="Bathware">
         <h3 class="card-header-title font-serif">Bathware</h3>
         <div class="swatch-grid-2x3">
-          <div class="swatch-box" style="background:#B8794F;" title="Copper Brass Faucet"></div>
-          <div class="swatch-box" style="background:#D6A47C;" title="Rose Gold Shower"></div>
-          <div class="swatch-box" style="background:#475569;" title="Matte Black Mixer"></div>
-          <div class="swatch-box" style="background:#94A3B8;" title="Chrome Rainhead"></div>
-          <div class="swatch-box" style="background:#F8FAFC;" title="Polished Tray"></div>
-          <div class="swatch-box" style="background:#64748B;" title="Brushed Steel Towel Bar"></div>
+          <div class="swatch-box" title="Copper Brass Faucet"><img src="public/bathware/WhatsApp Image 2026-05-12 at 22.37.45 (2).jpeg" alt="Copper Brass Faucet" loading="lazy"></div>
+          <div class="swatch-box" title="Rose Gold Shower"><img src="public/bathware/WhatsApp Image 2026-05-12 at 22.38.32 (1).jpeg" alt="Rose Gold Shower" loading="lazy"></div>
+          <div class="swatch-box" title="Matte Black Mixer"><img src="public/bathware/WhatsApp Image 2026-05-12 at 22.38.32 (2).jpeg" alt="Matte Black Mixer" loading="lazy"></div>
+          <div class="swatch-box" title="Chrome Rainhead"><img src="public/bathware/WhatsApp Image 2026-05-12 at 22.38.32.jpeg" alt="Chrome Rainhead" loading="lazy"></div>
+          <div class="swatch-box" title="Polished Tray"><img src="public/bathware/WhatsApp Image 2026-05-12 at 22.37.45 (2).jpeg" alt="Polished Tray" loading="lazy"></div>
+          <div class="swatch-box" title="Brushed Steel Towel Bar"><img src="public/bathware/WhatsApp Image 2026-05-12 at 22.38.32 (1).jpeg" alt="Brushed Steel Towel Bar" loading="lazy"></div>
         </div>
         <a class="card-footer-link" href="inspirations.html#bathware" data-cat="Bathware">View all inspirations →</a>
       </div>
 
-      <!-- Category Card 3: Pipes -->
-      <div class="carousel-card state-far-left" data-index="3" data-cat="Pipes">
-        <h3 class="card-header-title font-serif">Pipes</h3>
+      <!-- Category Card 3: Kitchen -->
+      <div class="carousel-card state-far-left" data-index="3" data-cat="Kitchen">
+        <h3 class="card-header-title font-serif">Kitchen</h3>
         <div class="swatch-grid-2x3">
-          <div class="swatch-box" style="background:#4A7A6B;" title="CPVC Hot Line"></div>
-          <div class="swatch-box" style="background:#33594D;" title="Heavy Drainage PVC"></div>
-          <div class="swatch-box" style="background:#64748B;" title="Steel Couplers"></div>
-          <div class="swatch-box" style="background:#94A3B8;" title="Elbow Joint"></div>
-          <div class="swatch-box" style="background:#CBD5E1;" title="Flex Hose"></div>
-          <div class="swatch-box" style="background:#334155;" title="Pressure Valve"></div>
+          <div class="swatch-box" title="Modular Kitchen"><img src="public/kitchen/kitchen.jpeg" alt="Modular Kitchen" loading="lazy"></div>
+          <div class="swatch-box" title="Granite Island"><img src="public/kitchen/kitchen (2).jpeg" alt="Granite Island" loading="lazy"></div>
+          <div class="swatch-box" title="Contemporary Kitchen"><img src="public/kitchen/kitchen (3).jpeg" alt="Contemporary Kitchen" loading="lazy"></div>
+          <div class="swatch-box" title="Luxury Kitchen Setup"><img src="public/kitchen/kitchen (4).jpeg" alt="Luxury Kitchen Setup" loading="lazy"></div>
+          <div class="swatch-box" title="Modern Cabinetry"><img src="public/kitchen/kitchen (5).jpeg" alt="Modern Cabinetry" loading="lazy"></div>
+          <div class="swatch-box" title="Classic Remodel"><img src="public/kitchen/Kitchen Before.jpeg" alt="Classic Remodel" loading="lazy"></div>
         </div>
         <a class="card-footer-link" href="inspirations.html#kitchen" data-cat="Kitchen">View all inspirations →</a>
       </div>
@@ -877,12 +888,12 @@
       <div class="carousel-card state-left" data-index="4" data-cat="Panels">
         <h3 class="card-header-title font-serif">Panels</h3>
         <div class="swatch-grid-2x3">
-          <div class="swatch-box" style="background:#6B5B8C;" title="Louvered PVC Panel"></div>
-          <div class="swatch-box" style="background:#4E3F6B;" title="Waterproof Wall Board"></div>
-          <div class="swatch-box" style="background:#D6A47C;" title="Fluted Oak Panel"></div>
-          <div class="swatch-box" style="background:#E2E8F0;" title="Acoustic Slat"></div>
-          <div class="swatch-box" style="background:#94A3B8;" title="Stone Pattern Panel"></div>
-          <div class="swatch-box" style="background:#1E293B;" title="Midnight Charcoal Slat"></div>
+          <div class="swatch-box" title="Louvered PVC Panel"><img src="public/panels/panels.jpeg" alt="Louvered PVC Panel" loading="lazy"></div>
+          <div class="swatch-box" title="Waterproof Wall Board"><img src="public/panels/panels (2).jpeg" alt="Waterproof Wall Board" loading="lazy"></div>
+          <div class="swatch-box" title="Fluted Oak Panel"><img src="public/panels/panels (3).jpeg" alt="Fluted Oak Panel" loading="lazy"></div>
+          <div class="swatch-box" title="Acoustic Slat"><img src="public/panels/panels.jpeg" alt="Acoustic Slat" loading="lazy"></div>
+          <div class="swatch-box" title="Stone Pattern Panel"><img src="public/panels/panels (2).jpeg" alt="Stone Pattern Panel" loading="lazy"></div>
+          <div class="swatch-box" title="Midnight Charcoal Slat"><img src="public/panels/panels (3).jpeg" alt="Midnight Charcoal Slat" loading="lazy"></div>
         </div>
         <a class="card-footer-link" href="inspirations.html#panels" data-cat="Panels">View all inspirations →</a>
       </div>
@@ -1061,7 +1072,7 @@
           name: 'Calacatta Gold Italian Marble',
           price: '₹ 185 / sq.ft',
           tag: 'Vitrified • High Gloss',
-          img: 'assets/tiles_product_1.png',
+          img: 'public/tiles/tiles (10).jpeg',
           desc: 'Premium Italian marble aesthetic with golden veining. Glazed vitrified slab tile engineered with zero porosity and supreme scratch resistance.',
           dim: '1200 x 600 mm',
           finish: 'Ultra High Gloss Polish',
@@ -1073,7 +1084,7 @@
           name: 'Royal Ivory Polish Slab',
           price: '₹ 140 / sq.ft',
           tag: 'Porcelain • Soft Silk',
-          img: 'assets/luxury_marble_tiles_1785225420599.png',
+          img: 'public/tiles/tiles (11).jpeg',
           desc: 'Warm cream ivory tile with cloud vein patterns, designed for grand living room floors and executive suites.',
           dim: '800 x 800 mm',
           finish: 'Polished Silk',
@@ -1085,7 +1096,7 @@
           name: 'Ocean Blue Vitrified Tile',
           price: '₹ 165 / sq.ft',
           tag: 'Glazed Vitrified',
-          bgColor: '#3E6B8C',
+          img: 'public/tiles/tiles (12).jpeg',
           desc: 'Vibrant oceanic azure vitrified tiles designed to create striking feature walls, bathroom accents, and reception desks.',
           dim: '1200 x 600 mm',
           finish: 'Mirror Polish',
@@ -1097,7 +1108,7 @@
           name: 'Charcoal Slate Rustic Tile',
           price: '₹ 120 / sq.ft',
           tag: 'Slate • Anti-Skid',
-          bgColor: '#1B2A3A',
+          img: 'public/tiles/tiles (13).jpeg',
           desc: 'Deep slate texture crafted for outdoor patios, pool decks, and rustic industrial accent walls.',
           dim: '600 x 300 mm',
           finish: 'Matte Textured R11',
@@ -1109,7 +1120,7 @@
           name: 'Warm Terracotta Natural Clay',
           price: '₹ 95 / sq.ft',
           tag: 'Eco-Ceramic',
-          bgColor: '#C4AA90',
+          img: 'public/tiles/tiles (2).jpeg',
           desc: 'Earthy terracotta finish bringing Mediterranean warmth to outdoor balconies, terraces, and courtyard spaces.',
           dim: '400 x 400 mm',
           finish: 'Raw Matte',
@@ -1121,7 +1132,7 @@
           name: 'Sky Blue Ceramic Mosaic',
           price: '₹ 210 / sq.ft',
           tag: 'Glass Mosaic',
-          bgColor: '#D4E0EB',
+          img: 'public/tiles/tiles (3).jpeg',
           desc: 'Mesh-mounted ceramic glass mosaic tiles ideal for swimming pools, luxury spa walls, and kitchen backsplashes.',
           dim: '300 x 300 mm Sheet',
           finish: 'Gloss Glass',
@@ -1133,7 +1144,7 @@
           name: 'Emerald Vein Onyx Slab',
           price: '₹ 240 / sq.ft',
           tag: 'Translucent Slab',
-          img: 'assets/sea_pearl_luxury_suite_1785225385629.png',
+          img: 'public/tiles/tiles (4).jpeg',
           desc: 'Backlit-compatible emerald green onyx slab tile for luxury bar counters, boutique hotel lobbies, and feature walls.',
           dim: '1600 x 800 mm',
           finish: 'Polished Crystal',
@@ -1145,7 +1156,7 @@
           name: 'Sandstone Heavy Duty Paver',
           price: '₹ 110 / sq.ft',
           tag: '20mm Heavy Duty',
-          bgColor: '#E2D5C3',
+          img: 'public/tiles/tiles (5).jpeg',
           desc: '20mm thick porcelain paver engineered to withstand heavy vehicular loads, frost, and extreme outdoor weather.',
           dim: '600 x 600 mm',
           finish: 'Grip Texture R11',
@@ -1163,7 +1174,7 @@
           name: 'Royal Matte Black Wall WC',
           price: '₹ 18,500',
           tag: 'Rimless Wall WC',
-          img: 'assets/bathware_sanitaryware_suite_1785225449404.png',
+          img: 'public/sanitaryware/sanitary (2).jpeg',
           desc: 'Wall-hung rimless toilet bowl with antibacterial nano-glaze, soft-close slender seat, and dual flush 3L/4.5L efficiency.',
           dim: '540 x 360 x 380 mm',
           finish: 'Matte Charcoal Black',
@@ -1175,7 +1186,7 @@
           name: 'Countertop Oval Vessel Basin',
           price: '₹ 7,200',
           tag: 'Tabletop Sink',
-          img: 'assets/media__1785225345889.png',
+          img: 'public/sanitaryware/sanitary (3).jpeg',
           desc: 'Thin-edge ceramic vessel sink with anti-stain glaze designed for modern minimalist vanity counters.',
           dim: '600 x 400 x 140 mm',
           finish: 'Pure Ceramic White',
@@ -1187,7 +1198,7 @@
           name: 'Alpine Gloss White Pedestal Sink',
           price: '₹ 5,800',
           tag: 'Free-Standing Sink',
-          bgColor: '#FAF8F5',
+          img: 'public/sanitaryware/sanitary ware (2).jpeg',
           desc: 'Classic full pedestal basin with integrated tap hole overflow. Built with high-density vitreous china.',
           dim: '580 x 460 x 850 mm',
           finish: 'High Gloss White',
@@ -1199,7 +1210,7 @@
           name: 'Warm Earth Commercial Urinal',
           price: '₹ 9,400',
           tag: 'Sensor Compatible',
-          bgColor: '#8C6A4A',
+          img: 'public/sanitaryware/sanitary ware (3).jpeg',
           desc: 'Compact wall-mounted urinal with integrated concealed trap and water-saving electronic flushing nozzle.',
           dim: '340 x 310 x 680 mm',
           finish: 'Warm Sand Matte',
@@ -1211,7 +1222,7 @@
           name: 'Concealed Cistern In-Wall Frame',
           price: '₹ 8,900',
           tag: 'Structural Tank',
-          bgColor: '#334155',
+          img: 'public/sanitaryware/sanitary ware (4).jpeg',
           desc: 'Heavy-duty steel frame for wall-mounted WCs with sound-insulated anti-sweat flush tank and dual push plate.',
           dim: '1120 x 500 x 120 mm',
           finish: 'Powder Coated Steel',
@@ -1223,7 +1234,7 @@
           name: 'Integrated Smart Bidet Suite',
           price: '₹ 45,000',
           tag: 'Smart Suite',
-          img: 'assets/bathware_sanitaryware_suite_1785225449404.png',
+          img: 'public/sanitaryware/sanitary ware.jpeg',
           desc: 'Electronic smart toilet featuring heated seat, warm water oscillating nozzle, air dryer, auto flushing, and wireless remote control.',
           dim: '680 x 390 x 470 mm',
           finish: 'Glazed Porcelain',
@@ -1241,8 +1252,8 @@
           name: 'Matte Black Rainfall Shower Set',
           price: '₹ 14,500',
           tag: 'Thermostatic Shower',
-          img: 'assets/bathware_product_1.png',
-          desc: 'Complete shower system featuring 300x300mm overhead rain shower head, brass handset, and anti-scald thermostatic diverter.',
+          img: 'public/bathware/WhatsApp Image 2026-05-12 at 22.37.45 (2).jpeg',
+          desc: 'Complete shower system featuring overhead rain shower head, brass handset, and anti-scald thermostatic diverter.',
           dim: '300 x 300 mm Head',
           finish: 'Matte Black PVD',
           water: 'Air-Injected Stream',
@@ -1253,7 +1264,7 @@
           name: 'Rose Gold Brass Basin Mixer',
           price: '₹ 6,800',
           tag: 'Mono Basin Tap',
-          img: 'assets/sea_pearl_luxury_suite_1785225385629.png',
+          img: 'public/bathware/WhatsApp Image 2026-05-12 at 22.38.32 (1).jpeg',
           desc: 'Single-lever copper rose gold basin faucet with ceramic disc cartridge tested for 500,000 opening cycles.',
           dim: 'Height 185 mm',
           finish: 'Rose Gold PVD',
@@ -1265,7 +1276,7 @@
           name: 'Chrome Waterfall Tub Spout',
           price: '₹ 4,200',
           tag: 'Wall Mount Spout',
-          bgColor: '#94A3B8',
+          img: 'public/bathware/WhatsApp Image 2026-05-12 at 22.38.32 (2).jpeg',
           desc: 'Wide mouth waterfall bath spout forged from lead-free solid brass with multi-layer chrome electroplating.',
           dim: 'Reach 160 mm',
           finish: 'Mirror Chrome',
@@ -1277,7 +1288,7 @@
           name: 'Brushed Nickel Accessories Set',
           price: '₹ 2,900',
           tag: '5-Piece Set',
-          bgColor: '#64748B',
+          img: 'public/bathware/WhatsApp Image 2026-05-12 at 22.38.32.jpeg',
           desc: 'Coordinated set including towel bar, paper holder, robe hook, soap dish, and tumbler holder in SS304 steel.',
           dim: 'Standard Wall Mount',
           finish: 'Brushed Nickel',
@@ -1289,7 +1300,7 @@
           name: 'Freestanding Floor Bath Mixer',
           price: '₹ 22,000',
           tag: 'Floor Standing',
-          img: 'assets/bathware_product_1.png',
+          img: 'public/bathware/WhatsApp Image 2026-05-12 at 22.37.45 (2).jpeg',
           desc: 'Floor-mounted bathtub filler tap with high arc swivel spout and integrated handheld spray shower wand.',
           dim: 'Height 1150 mm',
           finish: 'Matte Black & Brass',
@@ -1301,7 +1312,7 @@
           name: 'Concealed 3-Way Shower Diverter',
           price: '₹ 8,400',
           tag: 'Concealed Valve',
-          bgColor: '#475569',
+          img: 'public/bathware/WhatsApp Image 2026-05-12 at 22.38.32 (1).jpeg',
           desc: '3-inlet concealed diverter valve body with high-flow cartridge allowing simultaneous overhead and handset operation.',
           dim: 'Standard 1/2" NPT',
           finish: 'Forged Brass',
@@ -1310,81 +1321,81 @@
         }
       ]
     },
-    Pipes: {
-      categoryName: 'Pipes & Fittings Gallery',
-      badgeText: 'BUILDSY · PIPES & FITTINGS',
+    Kitchen: {
+      categoryName: 'Kitchen & Cabinetry Gallery',
+      badgeText: 'BUILDSY · KITCHEN COLLECTION',
       items: [
         {
-          id: 'p1',
-          name: 'Architectural CPVC Hot & Cold Line',
-          price: '₹ 320 / meter',
-          tag: 'SDR 11 CPVC',
-          img: 'assets/pipes_product_1.png',
-          desc: 'Chlorinated PVC plumbing pipe rated for continuous operating temperatures up to 93°C. Lead-free, non-corrosive, and fire retardant.',
-          dim: '1 Inch (32 mm)',
-          finish: 'Smooth Hydraulic',
-          water: 'Potable Water Safe',
-          warranty: '50 Years Life'
+          id: 'k1',
+          name: 'Modular Island Kitchen Suite',
+          price: '₹ 1,85,000',
+          tag: 'Modular Kitchen',
+          img: 'public/kitchen/kitchen.jpeg',
+          desc: 'Contemporary modular kitchen layout featuring soft-close acrylic shutters, integrated LED task lighting, and quartz island.',
+          dim: '3600 x 2400 mm',
+          finish: 'High Gloss Acrylic',
+          water: 'Waterproof Marine Ply',
+          warranty: '15 Years Warranty'
         },
         {
-          id: 'p2',
-          name: 'Heavy Drainage UPVC Soil Pipe',
-          price: '₹ 450 / meter',
-          tag: 'SWR Sewage Pipe',
-          bgColor: '#33594D',
-          desc: 'Heavy-duty soil & waste disposal pipe with rubber ring joint technology for 100% leak-proof underground installation.',
-          dim: '110 mm Outer Dia',
-          finish: 'UV Stabilized Grey',
-          water: 'SWR Drainage',
-          warranty: '30 Years Warranty'
+          id: 'k2',
+          name: 'Granite Countertop Kitchen setup',
+          price: '₹ 1,45,000',
+          tag: 'Granite Island',
+          img: 'public/kitchen/kitchen (2).jpeg',
+          desc: 'Sleek dark granite waterfall countertop paired with handleless matte grey base cabinets and pantry unit.',
+          dim: '3000 x 1800 mm',
+          finish: 'Matte Polyurethane',
+          water: 'Moisture Resistant',
+          warranty: '12 Years Warranty'
         },
         {
-          id: 'p3',
-          name: 'Brass Threaded Elbow & Tees',
-          price: '₹ 180 / pc',
-          tag: 'Brass Insert Fitting',
-          img: 'assets/pipes_product_1.png',
-          desc: 'High-pressure brass threaded CPVC transition fittings for secure leak-proof connections to sanitary faucets.',
-          dim: '1/2" x 1/2" Thread',
-          finish: 'Machined Brass',
-          water: 'Rated 25 Bar Pressure',
-          warranty: '25 Years Warranty'
-        },
-        {
-          id: 'p4',
-          name: 'Flexible SS Braided Hose',
-          price: '₹ 290 / pc',
-          tag: 'Faucet Connector',
-          bgColor: '#CBD5E1',
-          desc: 'Flexible SS304 braided hose connector with non-toxic EPDM inner tube and solid brass chrome hex nuts.',
-          dim: '600 mm Length',
-          finish: 'Braided SS Wire',
-          water: 'High Temp 90°C',
+          id: 'k3',
+          name: 'Contemporary Glass Backsplash',
+          price: '₹ 220 / sq.ft',
+          tag: 'Backsplash',
+          img: 'public/kitchen/kitchen (3).jpeg',
+          desc: 'Seamless toughened glass kitchen backsplash panel with oil-resistant nano finish for easy wiping and maintenance.',
+          dim: 'Custom Fit',
+          finish: 'Lacquered Glass',
+          water: 'Heat & Oil Proof',
           warranty: '10 Years Warranty'
         },
         {
-          id: 'p5',
-          name: 'Full Port Industrial Ball Valve',
-          price: '₹ 650 / pc',
-          tag: 'Control Valve',
-          bgColor: '#334155',
-          desc: 'Heavy forged brass ball valve with vinyl handle sleeve, designed for main water supply line shut-off control.',
-          dim: '1 Inch Female NPT',
-          finish: 'Nickel Plated Brass',
-          water: 'PN32 Max Pressure',
-          warranty: '15 Years Valve'
+          id: 'k4',
+          name: 'Luxury Open Plan Kitchen',
+          price: '₹ 2,20,000',
+          tag: 'Open Plan Suite',
+          img: 'public/kitchen/kitchen (4).jpeg',
+          desc: 'Premium open-concept kitchen with integrated breakfast bar, warm wood open shelving, and built-in appliance towers.',
+          dim: '4200 x 2700 mm',
+          finish: 'Natural Veneer & Matte',
+          water: 'BWP Grade',
+          warranty: '15 Years Warranty'
         },
         {
-          id: 'p6',
-          name: 'PPR Thermal Fusion Hot Pipe',
-          price: '₹ 280 / meter',
-          tag: 'Heat Fusion PPR',
-          bgColor: '#4A7A6B',
-          desc: 'Polypropylene random copolymer pipe joined via heat socket fusion for seamless zero-leak joint integrity.',
-          dim: '25 mm Outer Dia',
-          finish: 'Green PPR',
-          water: 'PN20 Class',
-          warranty: '50 Years Life'
+          id: 'k5',
+          name: 'Modern Overhead Cabinetry',
+          price: '₹ 95,000',
+          tag: 'Overhead Cabinets',
+          img: 'public/kitchen/kitchen (5).jpeg',
+          desc: 'Hydraulic lift-up wall cabinets with frosted glass doors and internal sensor lighting.',
+          dim: '2400 x 720 mm',
+          finish: 'Satin Laminate',
+          water: 'Termite Proof HDMR',
+          warranty: '10 Years Warranty'
+        },
+        {
+          id: 'k6',
+          name: 'Classic Wooden Kitchen Remodel',
+          price: '₹ 1,60,000',
+          tag: 'Classic Timber',
+          img: 'public/kitchen/Kitchen Before.jpeg',
+          desc: 'Timeless solid teak wood trim cabinet fronts combined with modern Blum soft-close hardware.',
+          dim: '3200 x 2100 mm',
+          finish: 'Natural Teak Polish',
+          water: 'Seasoned Hardwood',
+          warranty: '20 Years Warranty'
         }
       ]
     },
@@ -1397,7 +1408,7 @@
           name: 'Fluted Acoustic Wood Panel',
           price: '₹ 350 / sq.ft',
           tag: 'Acoustic Slat',
-          img: 'assets/panels_product_1.png',
+          img: 'public/panels/panels.jpeg',
           desc: 'Architectural acoustic slat wall paneling crafted with natural walnut wood veneer mounted on sound-dampening acoustic felt.',
           dim: '2400 x 600 x 21 mm',
           finish: 'Walnut & Black Felt',
@@ -1409,7 +1420,7 @@
           name: 'Waterproof Louvered PVC Panel',
           price: '₹ 180 / sq.ft',
           tag: '100% Waterproof',
-          img: 'assets/media__1785225345889.png',
+          img: 'public/panels/panels (2).jpeg',
           desc: 'Lightweight louvered PVC cladding panel resistant to water, humidity, and termites. Ideal for damp walls and TV backdrops.',
           dim: '2900 x 160 x 12 mm',
           finish: 'Charcoal Matte',
@@ -1421,7 +1432,7 @@
           name: 'Natural Fluted Oak Timber Slat',
           price: '₹ 290 / sq.ft',
           tag: 'Oak Wood Veneer',
-          bgColor: '#D6A47C',
+          img: 'public/panels/panels (3).jpeg',
           desc: 'Warm oak timber slats providing tactile texture and architectural depth to modern bedroom feature walls.',
           dim: '2700 x 120 mm',
           finish: 'Natural Oak Oil',
@@ -1433,7 +1444,7 @@
           name: 'Stone Texture Composite Panel',
           price: '₹ 420 / sq.ft',
           tag: '3D Faux Stone',
-          bgColor: '#94A3B8',
+          img: 'public/panels/panels.jpeg',
           desc: 'High-density polyurethane 3D stone panel reproducing natural stacked ledge stone without heavy wall load.',
           dim: '1200 x 600 mm',
           finish: 'Slate Grey Texture',
@@ -1445,7 +1456,7 @@
           name: 'Midnight Slate UV Exterior Board',
           price: '₹ 210 / sq.ft',
           tag: 'UV Exterior Board',
-          bgColor: '#1E293B',
+          img: 'public/panels/panels (2).jpeg',
           desc: 'Heavy-duty fiber cement UV panel engineered for modern exterior building facade cladding and entryway soffits.',
           dim: '2440 x 1220 x 8 mm',
           finish: 'Deep Matte Slate',
@@ -1457,7 +1468,7 @@
           name: 'Micro-Perforated Ceiling Slat',
           price: '₹ 380 / sq.ft',
           tag: 'Ceiling Slat',
-          img: 'assets/panels_product_1.png',
+          img: 'public/panels/panels (3).jpeg',
           desc: 'Micro-perforated ceiling panels designed for ambient sound control in home theaters, executive offices, and luxury lounges.',
           dim: '1200 x 600 mm',
           finish: 'Acoustic White',
